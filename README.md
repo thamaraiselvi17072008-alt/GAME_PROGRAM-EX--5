@@ -1,5 +1,5 @@
 # GAME_PROGRAM-EX--5
-Exp 5 - Making Player to collect the ammo and increase the bullet spawn count.
+EXP:5 - Making Player to collect the ammo and increase the bullet spawn count.
 ```
 Name : THAMARAISELVI V
 Reg no : 212225040467
